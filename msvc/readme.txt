@@ -55,10 +55,14 @@ This DLL contains all 5 current Win32 PA APIS (MME/DS/ASIO/WASAPI/WDMKS)
   which contains 2 projects (portaudio & portaudio_static) each with 6 configurations: Win32/x64 in both Debug, Release and ReleaseMinDependency,
   last of which removes dependency of all but basic OS system DLLs.
 
+  *If you want to build for Windows ARM64, there's a Visual Studio 2022 solution, so I suggest you open the portaudio.22.sln file
+  which contains 1 project (portaudio) with 12 configurations: Win32/x64/ARM64/ARM64X in both Debug, Release and ReleaseMinDependency,
+  last of which removes dependency of all but basic OS system DLLs.
+
   hit compile and hope for the best.
  
 3)Now in any  project, in which you require portaudio,
-  you can just link with portaudio_x86.lib, (or _x64) and of course include the 
+  you can just link with portaudio_x86.lib, (or _x64, or, for Windows ARM64, _a64, or _a64x) and of course include the 
   relevant headers
   (portaudio.h, and/or pa_asio.h , pa_x86_plain_converters.h) See (*)
   
